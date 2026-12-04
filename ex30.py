@@ -8,7 +8,7 @@ sharks = 17
 rays = 9
 dolphins = 15
 shrimp = 7
-anemone = 5
+anemone = 7
 
 
 if turtles > octopus:
