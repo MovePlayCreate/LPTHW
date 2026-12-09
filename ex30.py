@@ -6,7 +6,7 @@ turtles = 11
 octopus = 5
 sharks = 25
 rays = 21
-dolphins = 23
+dolphins = 24
 shrimp = 19
 anemone = 11
 
