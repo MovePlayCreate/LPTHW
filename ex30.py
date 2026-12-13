@@ -7,7 +7,7 @@ octopus = 15
 sharks = 9
 rays = 3
 dolphins = 5
-shrimp = 24
+shrimp = 25
 anemone = 23
 
 
