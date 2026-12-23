@@ -2,7 +2,7 @@
 people = 20
 cats = 30
 dogs = 10
-turtles = 11
+turtles = 13
 octopus = 9
 sharks = 5
 rays = 25
