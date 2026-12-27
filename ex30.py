@@ -5,8 +5,8 @@ dogs = 10
 turtles = 15
 octopus = 13
 sharks = 11
-rays = 5
-dolphins = 7
+rays = 7
+dolphins = 9
 shrimp = 5
 anemone = 24
 
